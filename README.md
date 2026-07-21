@@ -16,7 +16,7 @@ GitHub Releases.
 ## Downloads
 
 Grab the newest installer from the
-[**Releases page**](https://github.com/kswiatek92/chronicrow-releases/releases/latest).
+[**Releases page**](https://github.com/kswiatek92/Chronicrow/releases/latest).
 
 | Platform | File | Notes |
 |---|---|---|
