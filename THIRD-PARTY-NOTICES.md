@@ -1,8 +1,8 @@
 # Third-party notices
 
-The Chronicrow / Chronicle application bundles the third-party components
-below. Each remains under its own license; Chronicle's proprietary license
-applies to Chronicle's own code, never to these components.
+The Chronicrow application bundles the third-party components
+below. Each remains under its own license; Chronicrow's proprietary license
+applies to Chronicrow's own code, never to these components.
 
 ## Fonts (self-hosted, SIL Open Font License 1.1)
 

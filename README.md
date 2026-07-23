@@ -1,13 +1,16 @@
 # Chronicrow — downloads
 
-<!-- Landing-page link goes here when the site ships (Chronicle task 6.10). -->
+<!-- Landing-page link goes here when the site ships (task 6.10). -->
 
-**Chronicrow** (currently shipping under its working name, **Chronicle**) is a
-local-first consistency companion for novelists: track characters, places,
-events, and plot threads in a visual relation graph, write chapters with
-`@mention` links into that graph, and optionally connect your own LLM API key
-for grammar, style, and consistency proof-checking. Everything runs on your
-machine — no account, no cloud, no subscription. The app is **free to use**.
+**Chronicrow** is a local-first consistency companion for novelists: track
+characters, places, events, and plot threads in a visual relation graph, and
+write chapters with `@mention` links into that graph. Built-in writing aids —
+spellcheck, punctuation and typography checks, and story-consistency checks —
+run entirely on your machine, deterministically, with no AI involved.
+Optionally connect your own LLM API key for a deeper review pass: grammar and
+style feedback, proof-checking your prose against your worldbuilding, and
+relation suggestions. Everything runs on your machine — no account, no cloud,
+no subscription. The app is **free to use**.
 
 This repository is the **public download feed**: the application's source code
 is closed (see [LICENSE](LICENSE)), and installers are published here as
@@ -49,7 +52,7 @@ pipeline built, but your OS cannot verify that and will warn:
 - **macOS (Gatekeeper):** "cannot be opened because the developer cannot be
   verified" (or "is damaged"). Right-click the app → **Open** → **Open** to
   run it anyway, or clear the quarantine flag:
-  `xattr -d com.apple.quarantine /Applications/Chronicle.app`.
+  `xattr -d com.apple.quarantine /Applications/Chronicrow.app`.
 - **Windows (SmartScreen):** "Windows protected your PC". Click
   **More info** → **Run anyway**.
 
