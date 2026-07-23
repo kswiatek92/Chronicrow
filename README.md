@@ -26,6 +26,20 @@ Grab the newest installer from the
 | Debian / Ubuntu (x64) | `.deb` | Installs via `apt` / `dpkg`. **Does not self-update** — install newer releases the same way. |
 | Fedora family (x64) | `.rpm` | Installs via `dnf` / `rpm`. **Does not self-update** — install newer releases the same way. |
 
+## Linux notes
+
+- **AppImage on non-Ubuntu distributions (Fedora, Arch, openSUSE…):** the
+  AppImage carries its own WebKit stack, which on some systems used to fail
+  graphics (EGL) initialization and open a blank window. Since the next
+  release the app detects this situation on Wayland and self-heals at launch.
+  If you still get a blank window, please use the `.deb`/`.rpm` for now (they
+  use your system's WebKit) and report it on the Releases page.
+- **AppImage icon:** a directly-run AppImage may show a generic icon in your
+  dock/app switcher (GNOME on Wayland resolves icons only for *installed*
+  applications). That's inherent to portable AppImages — integrate it with a
+  tool like AppImageLauncher, or install the `.deb`/`.rpm`, and the real icon
+  appears.
+
 ## Unsigned builds — what your OS will say
 
 The installers are currently **not code-signed** (signing certificates are
